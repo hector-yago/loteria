@@ -1,5 +1,7 @@
 # Lotería Navidad (PWA, antes «Mis Décimos»)
-Proyecto nuevo, personal. Angular 22 (standalone, signals, OnPush) + Dexie (IndexedDB) + Service Worker (`@angular/pwa`).
+
+- perfil: web-spa · estándares: v0.2.0
+- Proyecto nuevo, personal. Angular 22 (standalone, signals, OnPush) + Dexie (IndexedDB) + Service Worker (`@angular/pwa`).
 - Datos solo en el móvil (IndexedDB); nada se sube. La app no hace llamadas de red de datos (sin cámara ni OCR: se retiró porque no funcionaba en el móvil).
 - Importes SIEMPRE en céntimos enteros (`importeCent`); formato con `formatoEuros`.
 - Lógica pura en `src/app/core` (reparto, backup) con tests `*.spec.ts`; las páginas en `src/app/pages`.
